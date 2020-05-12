@@ -25,13 +25,13 @@ Dabei sollen sich Anziehungs- und weitere Kräfte möglichst physikalisch akkura
 **TL;DR:**
 
 * Spielfeld mit geometrischen Objekten: Spielerobjekte als farbige Kreise, andere Objekte als hellgraue kantige Formen.
+* Physikalische Bewegungssysmulation, gleichzeitig für alle Spieler/Objekte auf dem Spielfeld.
 * Objekte (auch Spielerobj.) haben eigenes Gewicht und Trägheit. Bei Bewegung wirkt dieses mit/gegen ausgeübte Kräfte.
-* Steuerung über be-/entschleunigen des Spielerobjektes (simulierte Kräfte statt isntantane Bewegungen)
-* Spieler habe "Gravitationsfeld" mit max. Radius. Kraft steigt mit reduzierter Distnaz zu Spieler an.
+* Steuerung über be-/entschleunigen des Spielerobjektes (simulierte Kräfte statt isntantane Bewegungen).
+* Spieler habe "Gravitationsfeld" mit max. Radius. Kraft steigt mit reduzierter Distanz zum Spieler an.
 * Andere Objekte haben keine eigene Gravitation.
 * Obj. in Grav.-Feld eines Spielers, werden zu diesem hingezogen.
 * Gravitation der Spieler wirkt mit/gegen Trägheit, andere Kraftvektoren die auf Objekte einwirken. 
-* Physikalische Bewegungssysmulation, gleichzeitig für alle Spieler/Objekte auf dem Spielfeld.
 * Spieler soll sich möglichst geschickt bewegen, um Objekte so zu manipulieren, dass sie sich mit genug Kraft auf den Gegner zubewegen.
 * Spielziel ist es dafür zu sorgen, das der Gegner durch ein schnelles Objekt getroffen wird (sei es durch direkten "Wurf" auf den Gegner, oder "Kettenreaktion" aus Kolision von Objekten).
 
