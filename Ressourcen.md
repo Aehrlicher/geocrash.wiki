@@ -2,6 +2,8 @@ Are we game yet: https://arewegameyet.com/
 
 GGEZ library: https://crates.io/crates/ggez
 
+nphysics package: https://nphysics.org/rustdoc/nphysics2d/
+
 
 Piston "Game Engine", woher Piston Window kommt.
 https://github.com/PistonDevelopers/piston
@@ -18,5 +20,3 @@ https://github.com/ErikBjare/rust-exploration
 einfaches Tutorial für Piston: https://github.com/Menschenkindlein/left-right/blob/master/tutorial.md
 
 piston collada package: http://docs.piston.rs/piston_collada/collada/
-
-nphysics package: https://nphysics.org/rustdoc/nphysics2d/
