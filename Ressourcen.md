@@ -11,3 +11,5 @@ Kleine n-Body Sim in Rust: (untested)
 https://github.com/ErikBjare/rust-exploration
 
 einfaches Tutorial für Piston: https://github.com/Menschenkindlein/left-right/blob/master/tutorial.md
+
+piston collada package: http://docs.piston.rs/piston_collada/collada/
